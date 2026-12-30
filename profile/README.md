@@ -53,7 +53,7 @@ Canonical Forgejo org: **[git.exil.es/algo](https://git.exil.es/algo)** (automat
 
 | Project | What it does |
 |---|---|
-| **[superconductor](https://github.com/sub-net/superconductor)** | First-principles PBE+U (Quantum ESPRESSO 7.2) and Wick-verified multiorbital Matsubara FLEX code, relaxed crystal structures, and raw JSON provenance datasets for bilayer nickelate oxyfluorides ($\mathrm{La}_{1+y}\mathrm{Ba}_{2-y}\mathrm{Ni}_2\mathrm{O}_5\mathrm{F}_2$, Zenodo `10.5281/zenodo.25251193`) |
+| **[superconductor](https://github.com/sub-net/superconductor)** | First-principles PBE+U (Quantum ESPRESSO 7.2) and Wick-verified multiorbital Matsubara FLEX code, relaxed crystal structures, and raw JSON provenance datasets for bilayer nickelate oxyfluorides (La<sub>1+y</sub>Ba<sub>2−y</sub>Ni<sub>2</sub>O<sub>5</sub>F<sub>2</sub>, Zenodo `10.5281/zenodo.25251193`) |
 
 ---
 
