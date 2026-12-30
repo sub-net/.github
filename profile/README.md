@@ -1,6 +1,18 @@
-# Sub-Net e.U. — Open Source
+<p align="center">
+  <a href="https://sub-net.at">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sub-net/.github/master/profile/logo-dark-800.png" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sub-net/.github/master/profile/logo-light-800.png" />
+      <img alt="sub-net" src="https://raw.githubusercontent.com/sub-net/.github/master/profile/logo-light-800.png" width="320" />
+    </picture>
+  </a>
+</p>
 
-Bare-metal Ring-0 Rust unikernels, pure-Rust `#![no_std]` codecs & robotics algorithms, and computational physics research from **[Sub-Net e.U.](https://sub-net.at)** (Hartl, Austria).
+<p align="center">
+  <strong>IT Infrastructure &middot; AI &amp; Local LLMs &middot; Open-Source Systems</strong><br />
+  Bare-metal Ring-0 Rust unikernels, pure-Rust <code>#![no_std]</code> codecs &amp; robotics algorithms, and computational physics from <a href="https://sub-net.at">Sub-Net e.U.</a> (Hartl, Austria).
+</p>
+
 
 Every project below is an original implementation — zero hidden C codec wrappers, zero guest OS overhead where it counts, metric/SI units throughout, and MIT-licensed unless noted otherwise.
 
