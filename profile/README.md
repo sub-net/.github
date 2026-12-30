@@ -61,6 +61,14 @@ Canonical Forgejo org: **[git.exil.es/algo](https://git.exil.es/algo)** (automat
 
 ---
 
+## Embedded Systems & Hardware
+
+| Project | What it does | Highlights |
+|---|---|---|
+| **[argus-rl](https://github.com/sub-net/argus-rl)** | Cleanroom Rust IP camera daemon & Novatek HDAL/board crates (`ARMv7` / `NT98566` / Reolink RLC-820A `IPC_56064M8MP`) | **`~2.5–3.1 MiB` RSS**; pure-Rust `std` + `libc` only; dual-stream 4K H.265+AAC & H.264 RTSP-over-TCP, native 4K HW JPEG, IR/motion, unbrickable streaming `mtd9` OTA ([canonical](https://git.exil.es/Sub-Net-Public/argus-rl)) |
+
+---
+
 ## Computational Physics & Research
 
 | Project | What it does |
