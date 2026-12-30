@@ -14,7 +14,7 @@
 </p>
 
 
-Every project below is an original implementation — zero hidden C codec wrappers, zero guest OS overhead where it counts, metric/SI units throughout, and MIT-NC-licensed unless noted otherwise.
+Every project below is an original implementation — zero hidden C codec wrappers, zero guest OS overhead where it counts, metric/SI units throughout, and MITNC-1.1-licensed unless noted otherwise.
 
 ---
 
@@ -37,7 +37,7 @@ Run network services and GPU LLM inference directly in Ring 0 with no Linux gues
 
 ## Sub-Algo — Pure-Rust `#![no_std]` Codecs & Robotics Algorithms
 
-Original, MIT-NC-licensed `#![no_std]` + `alloc` Rust libraries shipping a consistent multi-target workspace: **Rust core**, **CLI**, panic-safe **C99 FFI** (`cdylib` + `staticlib` + `pkg-config`), **WebAssembly** (`wasm-bindgen`), and **WGSL GPU compute** (`wgpu`) where applicable.
+Original, MITNC-1.1-licensed `#![no_std]` + `alloc` Rust libraries shipping a consistent multi-target workspace: **Rust core**, **CLI**, panic-safe **C99 FFI** (`cdylib` + `staticlib` + `pkg-config`), **WebAssembly** (`wasm-bindgen`), and **WGSL GPU compute** (`wgpu`) where applicable.
 
 Canonical Forgejo org: **[git.exil.es/algo](https://git.exil.es/algo)** (automatically push-mirrored here on every commit).
 

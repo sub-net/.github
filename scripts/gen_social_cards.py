@@ -457,7 +457,7 @@ def render_card(spec, logo_img, out_path):
     lx, ly = int(sep_x + 22 + cat_w + 13), int(hy + 18)
     draw.ellipse([lx - 4, ly - 4, lx + 4, ly + 4], fill=(*LED, 255))
 
-    right_lbl = "MIT-NC  ·  SUB-NET.AT"
+    right_lbl = "MITNC-1.1  ·  SUB-NET.AT"
     rw = draw.textlength(right_lbl, font=f_cat, features=NO_LIGA)
     draw.text((cx1 - 44 - rw, hy + 8), right_lbl, font=f_cat, fill=(*MUTED, 255), features=NO_LIGA)
 
