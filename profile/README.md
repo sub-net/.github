@@ -69,6 +69,15 @@ Canonical Forgejo org: **[git.exil.es/algo](https://git.exil.es/algo)** (automat
 
 ---
 
+## AI Benchmarks & Evaluation
+
+| Project | What it does |
+|---|---|
+| **[llm-benchmark](https://github.com/sub-net/llm-benchmark)** | Reproducible head-to-head shootouts between self-hosted open-weight models — LLMs, VLMs, and classifiers ([canonical](https://git.exil.es/Sub-Net-Public/llm-benchmark)) |
+| **[reasoning-language](https://github.com/sub-net/reasoning-language)** | Does the language of thought matter? Reasoning-language benchmarks on self-hosted Qwen3.8-Flash-Next across natural languages, dense-symbolic notation, and 32 reasoning media ([canonical](https://git.exil.es/Sub-Net-Public/reasoning-language)) |
+
+---
+
 ## Computational Physics & Research
 
 | Project | What it does |
