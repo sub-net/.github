@@ -47,17 +47,34 @@ Canonical Forgejo org: **[git.exil.es/algo](https://git.exil.es/algo)** (automat
 |---|---|---|---|
 | **[SubWindSplat](https://github.com/sub-net/SubWindSplat)** | `WSP2`–`WSP6`, `WSA1` | Bit-exact lossless random-seek codec for animated Gaussian splats (**2×–10× faster** decode than C++17 upstream; **157–229 µs/frame** WGSL GPU) + **40.3×** training-free AtlasLC 3DGS compression | `no_std`, CLI, C99, WASM, WGSL, `.deb` |
 | **[SubMeshPack](https://github.com/sub-net/SubMeshPack)** | `SMP4` | GLB & full glTF 2.0 scene codec — 12–16-bit quantization (crack-free global grid), `oct8`/`oct10` normals, meshlet triangle-strip coding, decoder-adaptive Recoil rANS | `no_std`, CLI, C99, WASM |
-| **[SubGridPack](https://github.com/sub-net/SubGridPack)** | `SGP1` | Error-bounded 2D scientific raster & DEM codec — 3-level STZ hierarchical cubic-spline prediction, exact NoData bitmask, temporal I/P frames, progressive tiled & ROI decode | `no_std`, CLI, C99, WASM |
-| **[SubDepthPack](https://github.com/sub-net/SubDepthPack)** | `SDP1` | Lossless & bounded-quantization SIMD codec for 16-bit RGB-D depth, radiometric thermal, and LiDAR range frames (`MED_2D`/`HORIZ_DELTA`, `SIMD_PFOR` & Recoil rANS) | `no_std`, CLI, C99, WASM |
-| **[SubSeriesPack](https://github.com/sub-net/SubSeriesPack)** | `SSP1` | Bit-exact IEEE-754 streaming decimal-XOR (`DeXOR`) & seekable block codec for float telemetry (`~1.12 bits/ts`, `0.27 ms` 7-day range query over 1-year archive) | `no_std`, CLI, C99, WASM |
+| **[SubGridPack](https://github.com/sub-net/SubGridPack)** | `SGP1` v4/v5 | Error-bounded 2D/3D scientific raster & volumetric brick codec — 3-level STZ hierarchical cubic-spline prediction, exact NoData bitmask, I/P frames, progressive tiled & ROI decode | `no_std`, CLI, C99, WASM, `.deb` |
+| **[SubDepthPack](https://github.com/sub-net/SubDepthPack)** | `SDP1`, `ALRI` v1 | Lossless & bounded-quantization SIMD codec for 16-bit RGB-D depth, radiometric thermal, and LiDAR range frames (`MED_2D`/`HORIZ_DELTA`, `SIMD_PFOR`, Recoil rANS & `ALRI` v1 front-end) | `no_std`, CLI, C99, WASM, `.deb` |
+| **[SubSeriesPack](https://github.com/sub-net/SubSeriesPack)** | `SSP1`, `ALRT` v1 | Bit-exact IEEE-754 streaming decimal-XOR (`DeXOR`), seekable blocks, and alert-preserving bounded compression for float telemetry & time-series | `no_std`, CLI, C99, WASM, `.deb` |
+| **[SubVoxelPack](https://github.com/sub-net/SubVoxelPack)** | `SVP1` | Multi-material SVDAG/brick voxel codec, Antipodal GWN solid voxelizer, and Surface Nets / greedy mesher | `no_std`, SIMD, CLI, C99, WASM, WGSL, `.deb` |
+| **[SubPointPack](https://github.com/sub-net/SubPointPack)** | `SPT1` | Progressive Morton-octree-indexed multi-attribute 3D LiDAR point cloud codec with bit-plane slicing and Recoil rANS | `no_std`, SIMD, CLI, C99, WASM, WGSL, `.deb` |
+| **[SubAnimPack](https://github.com/sub-net/SubAnimPack)** | `SAP1` | Error-bounded skeletal animation and joint-trajectory codec with log-map/smallest-3 quaternion coding and `O(1)` seek | `no_std`, SIMD, CLI, C99, WASM, WGSL, `.deb` |
+| **[SubTexPack](https://github.com/sub-net/SubTexPack)** | `STP1` | RDO GPU texture and PBR atlas supercompression codec with `BC7`/`BC4`/`BC5`/`ASTC 4×4` transcode and lossless MED planes | `no_std`, SIMD, CLI, C99, WASM, WGSL, `.deb` |
+| **[SubTensorPack](https://github.com/sub-net/SubTensorPack)** | `STN1` | GEMM-aligned lossless 4-way rANS, `EXP_MANT_SPLIT`, MX-native VQ, and FWHT KV-cache tensor codec | `no_std`, SIMD, CLI, C99, WASM, WGSL, `.deb` |
 
-### Robotics, Precision Agriculture & 3D Geometry
+### Robotics, Vision, Geometry & Layout
 
-| Project | Domain & Highlights | Targets |
-|---|---|---|
-| **[SubVoxelCrown](https://github.com/sub-net/SubVoxelCrown)** | Sparse `8×8×8` bitmask (`SVC1`) canopy voxelizer for porosity-aware Effective Volume, LAI, trunk caliper fitting, 3D DDA raycasting, Fast GICP & variable-rate `L/ha` spray maps | `no_std`, SIMD, CLI, C99, WASM, WGSL |
-| **[SubRowAlign](https://github.com/sub-net/SubRowAlign)** | Gap-tolerant orchard & row-crop trunk registration (RANSAC + DTW + cascade-graph matching) in local metric ENU for RTK-degraded field robotics | `no_std`, CLI, C99, WASM |
-| **[SubPathPlan](https://github.com/sub-net/SubPathPlan)** | Slope-energy and battery-aware coverage & headland-turn route planner over row graphs and DEMs (terramechanics model, cross-slope hazard checks, CARP sortie splitting) | `no_std`, CLI, C99, WASM |
+| Project | Wire Format | Domain & Highlights | Targets |
+|---|---|---|---|
+| **[SubVoxelCrown](https://github.com/sub-net/SubVoxelCrown)** | `SVC1` | Sparse `8×8×8` bitmask canopy voxelizer for porosity-aware Effective Volume, LAI, trunk caliper fitting, 3D DDA raycasting, Fast GICP & variable-rate `L/ha` spray maps | `no_std`, SIMD, CLI, C99, WASM, WGSL |
+| **[SubRowAlign](https://github.com/sub-net/SubRowAlign)** | — | Gap-tolerant orchard & row-crop trunk registration (RANSAC + DTW + cascade-graph matching) in local metric ENU for RTK-degraded field robotics | `no_std`, CLI, C99, WASM |
+| **[SubPathPlan](https://github.com/sub-net/SubPathPlan)** | — | Slope-energy and battery-aware coverage & headland-turn route planner over row graphs and DEMs (terramechanics model, cross-slope hazard checks, CARP sortie splitting) | `no_std`, CLI, C99, WASM |
+| **[SubTagPose](https://github.com/sub-net/SubTagPose)** | `TGP1` | Fiducial `tag36h11` detector, `PnP-ProCay78` planar pose solver, and Huber multi-tag `SE(3)`/`SE(2)` alignment | `no_std`, SIMD, CLI, C99, WASM, `.deb` |
+| **[SubTrackMOT](https://github.com/sub-net/SubTrackMOT)** | `STM1` | Rectangular Jonker-Volgenant assignment, `ByteTrack`, and `OC-SORT` multi-object tracker with 2D/3D cost kernels | `no_std`, SIMD, CLI, C99, WASM, `.deb` |
+| **[SubOrthoRoute](https://github.com/sub-net/SubOrthoRoute)** | `SOR1` | Port-constrained orthogonal graph layout and multi-layer H/V channel router with certified geometric checks | `no_std`, CLI, C99, WASM, `.deb` |
+
+### Physics, Networking & Signal Processing
+
+| Project | Wire Format | Domain & Highlights | Targets |
+|---|---|---|---|
+| **[SubHydroFlow](https://github.com/sub-net/SubHydroFlow)** | `SHF1` | DEM hydrology, tiled Priority-Flood, MUSCL-Hancock shallow-water solver, Eikonal, and horizon/SVF physics | `no_std`, SIMD, CLI, C99, WASM, WGSL, `.deb` |
+| **[SubWireFEC](https://github.com/sub-net/SubWireFEC)** | `SWF1` | Streaming Tetrys/SW-RLNC and block Cauchy MDS Reed-Solomon / RaptorQ-style packet erasure FEC over `GF(2⁸)` | `no_std`, SIMD, CLI, C99, WASM, `.deb` |
+| **[SubRoomDSP](https://github.com/sub-net/SubRoomDSP)** | `SRD1` | Zero-alloc coupled GFDN reverberator and HOA1–HOA3 / MagLS spatial audio DSP | `no_std`, SIMD, CLI, C99, WASM, WGSL, `.deb` |
+| **[SubBioDSP](https://github.com/sub-net/SubBioDSP)** | `SBD1` | Causal Riemannian SPD EEG/SSVEP and WiFi-CSI signal processing library with SOS filtering and MUSIC | `no_std`, SIMD, CLI, C99, WASM, WGSL, `.deb` |
 
 ---
 
