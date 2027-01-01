@@ -196,7 +196,7 @@ CARDS = [
         "tiles": [("IPV6-FIRST", "RFC 5970"), ("PROXMOX", "VFIO + PVH"), ("NVDIMM", "ivshmem")],
         "art": [
             ("┌──[ ANSIBLE PLAYBOOKS ]──────────┐", "green"),
-            ("│  IPv6-first  ·  sanitized MIT   │", "muted"),
+            ("│  IPv6-first·sanitized MITNC-1.1 │", "muted"),
             ("├─────────────────────────────────┤", "line"),
             ("│  ├─ uefi-ipv6-http-pxe-boot.yml │", "text"),
             ("│  ├─ proxmox-vfio.yml            │", "text"),
